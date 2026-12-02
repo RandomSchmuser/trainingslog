@@ -1,6 +1,6 @@
 /* Trainingslog: Offline-Cache. Bei einer neuen Version die Nummer in C erhöhen. */
-const C = 'trainingslog-5';
-const FILES = ['./index.html', './manifest.webmanifest', './roboto.woff', './icon-192.png', './icon-512.png'];
+const C = 'trainingslog-6';
+const FILES = ['./index.html', './manifest.webmanifest', './roboto.woff', './icon-app-192.png', './icon-app-512.png'];
 const PATHS = new Set(FILES.map(f => new URL(f, self.location).pathname));
 
 self.addEventListener('install', e => {
