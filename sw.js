@@ -1,5 +1,5 @@
 /* Trainingslog: Offline-Cache. Bei einer neuen Version die Nummer in C erhöhen. */
-const C = 'trainingslog-6';
+const C = 'trainingslog-7';
 const FILES = ['./index.html', './manifest.webmanifest', './roboto.woff', './icon-app-192.png', './icon-app-512.png'];
 const PATHS = new Set(FILES.map(f => new URL(f, self.location).pathname));
 
